@@ -1,0 +1,6 @@
+{
+  "name": "결제금액 및 무료배송 판정 계산기",
+  "description": "상품정가, 할인금액, 무료배송기준을 입력하여 최종 결제금액과 무료배송 또는 추가구매안내 판정을 즉시 확인하는 계산기입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
